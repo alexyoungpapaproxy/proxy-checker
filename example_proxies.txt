@@ -1,0 +1,14 @@
+# One proxy per line. Blank lines and lines starting with '#' are ignored.
+# Replace these with your own proxies before running.
+#
+# Supported formats:
+#   ip:port
+#   ip:port:user:pass
+#   user:pass@ip:port
+#   socks5://ip:port
+#   http://user:pass@ip:port
+
+203.0.113.10:8080
+203.0.113.11:8080:myuser:mypass
+myuser:mypass@203.0.113.12:8080
+socks5://203.0.113.13:1080
